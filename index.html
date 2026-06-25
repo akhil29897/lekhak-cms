@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<script>(function(){try{var t=localStorage.getItem('bd-theme');if(t!=='light'&&t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t);var p=localStorage.getItem('bd-palette')||'terracotta';document.documentElement.setAttribute('data-palette',p);var l=localStorage.getItem('bd-lang');var q=null;try{q=new URLSearchParams(location.search).get('lang');}catch(_){}if(q==='en'||q==='hi'){l=q;localStorage.setItem('bd-lang',q);}if(l==='en')document.documentElement.setAttribute('lang','en');}catch(e){document.documentElement.setAttribute('data-theme','light');document.documentElement.setAttribute('data-palette','terracotta');}})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>लेखक नाम · Author Name</title>
+<meta name="description" content="लेखक नाम — समकालीन लेखक की आधिकारिक वेबसाइट। Author Name — the official website of a contemporary author: books, essays and work.">
+<meta name="theme-color" content="#A0431F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15120E" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://example.com/">
+<link rel="alternate" hreflang="hi" href="https://example.com/">
+<link rel="alternate" hreflang="en" href="https://example.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="लेखक नाम · Author Name">
+<meta property="og:title" content="लेखक नाम · Author Name">
+<meta property="og:description" content="समकालीन लेखक की आधिकारिक वेबसाइट — पुस्तकें, लेख और रचनाएँ।">
+<meta property="og:image" content="https://example.com/assets/photos/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="लेखक नाम / Author Name">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@yourhandle">
+<meta name="twitter:creator" content="@yourhandle">
+<meta name="twitter:title" content="लेखक नाम · Author Name">
+<meta name="twitter:description" content="समकालीन लेखक — पुस्तकें, लेख और रचनाएँ।">
+<meta name="twitter:image" content="https://example.com/assets/photos/og-card.jpg">
+<meta name="twitter:image:alt" content="लेखक नाम / Author Name">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Author Name","jobTitle":"Author","description":"Official website of a contemporary author — books, essays and work.","url":"https://example.com/"}</script>
+<link rel="preload" href="assets/fonts/RozhaOne_AlZy_zVFtYP12Zncg2kRc335fh4DolH3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/TiroDevanagariHindi_55xyezN7P8T4e0_CfIJrwdodg9HoYw0i-M9vTuMPXm4I3X_o.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=e55ee39cd8" onerror="this.onerror=null;this.href='assets/fonts/fonts.css?v=e55ee39cd8&amp;r='+Date.now()">
+<link rel="stylesheet" href="assets/css/style.css?v=14c5930323" onerror="this.onerror=null;this.href='assets/css/style.css?v=14c5930323&amp;r='+Date.now()">
+<script>/* CSS self-heal: if a render-blocking stylesheet drops on a flaky connection, re-inject it so the page never stays fully unstyled */
+(function(){function styled(){try{return !!getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();}catch(e){return true;}}
+function heal(){if(styled())return;var l=document.createElement('link');l.rel='stylesheet';l.href='assets/css/style.css?v=14c5930323&r='+Date.now();document.head.appendChild(l);}
+window.addEventListener('load',function(){setTimeout(heal,400);});setTimeout(heal,3500);})();</script>
+</head>
+<body>
+<a class="skip" href="#main" data-hi="मुख्य सामग्री पर जाएँ" data-en="Skip to content">मुख्य सामग्री पर जाएँ</a>
+<div class="sprog" id="sprog"></div>
+
+<div class="nl-bar" id="nlBar" hidden>
+  <span class="nl-bar-tx" data-hi="नई किताबों और आयोजनों की ख़बर सीधे अपने इनबॉक्स में पाएँ।" data-en="Get word of new books & events, straight to your inbox.">नई किताबों और आयोजनों की ख़बर सीधे अपने इनबॉक्स में पाएँ।</span>
+  <button class="nl-bar-cta" id="nlBarCta" data-hi="सदस्य बनें →" data-en="Subscribe →">सदस्य बनें →</button>
+  <button class="nl-bar-x" id="nlBarX" data-hi-aria="बंद करें" data-en-aria="Dismiss">×</button>
+</div>
+
+<button class="nl-rail" id="nlRail" hidden data-hi-aria="न्यूज़लेटर के लिए सदस्य बनें" data-en-aria="Subscribe to the newsletter"><span data-hi="न्यूज़लेटर" data-en="Newsletter">न्यूज़लेटर</span></button>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a class="nav-brand" href="#top" data-hi="लेखक <b>नाम</b>" data-en="Author <b>Name</b>">लेखक <b>नाम</b></a>
+    <div class="nav-right">
+      <button class="lang-tog" id="langTog" data-hi-aria="भाषा बदलें: English" data-en-aria="भाषा बदलें: हिंदी">EN</button>
+      <button class="theme-tog" id="themeTog" data-hi-aria="थीम बदलें: दिन/रात" data-en-aria="Toggle day / night theme">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 109.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="chips" id="chips" role="navigation" aria-label="अनुभाग" data-hi-aria="अनुभाग" data-en-aria="Sections">
+    <a href="#about" data-hi="परिचय" data-en="About">परिचय</a>
+    <a href="#books" data-hi="कृतियाँ" data-en="Works">कृतियाँ</a>
+    <a href="#forthcoming" data-hi="आगामी" data-en="Upcoming">आगामी</a>
+    <a href="#films" data-hi="सिनेमा" data-en="Cinema">सिनेमा</a>
+    <a href="#awards" data-hi="सम्मान" data-en="Awards">सम्मान</a>
+    <a href="#timeline" data-hi="यात्रा" data-en="Journey">यात्रा</a>
+    <a href="#appearances" data-hi="आयोजन" data-en="Events">आयोजन</a>
+    <a href="#press" data-hi="मीडिया" data-en="Media">मीडिया</a>
+    <a href="#notes" data-hi="नोट्स" data-en="Notes">नोट्स</a>
+    <a href="#gallery" data-hi="तस्वीरें" data-en="Gallery">तस्वीरें</a>
+    <a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a>
+  </div>
+</nav>
+
+<main id="main">
+<a id="top"></a>
+<header class="hero"><div class="wrap">
+  <div class="topline">
+    <span data-hi="लेखक · कवि · आलोचक" data-en="Author · Poet · Critic">लेखक · कवि · आलोचक</span>
+    <span data-hi="हिंदी साहित्य · 2017 से" data-en="Hindi Literature · est. 2017">हिंदी साहित्य · 2017 से</span>
+  </div>
+  <div class="hero-grid">
+    <div>
+      <div class="kick" data-hi="समकालीन हिंदी कथा-संसार की एक भरोसेमंद आवाज़" data-en="A trusted voice in contemporary Hindi fiction">समकालीन हिंदी कथा-संसार की एक भरोसेमंद आवाज़</div>
+      <h1 class="masthead"><span class="l l1" data-hi="लेखक" data-en="Author">लेखक</span><span class="l l2" data-hi="नाम" data-en="Name">नाम</span></h1>
+      <p class="standfirst" data-key="heroStandfirst" data-hi="समकालीन लेखक" data-en="Contemporary author">समकालीन लेखक<b>जीता-जागता, चलता-फिरता व्यंग्य</b> हूँ।</p>
+      <p class="lead" data-key="heroLead" data-hi="पुस्तकें, लेख और रचनाएँ — सब एक ही जगह।" data-en="Books, essays and work, all in one place.">पुस्तकें, लेख और रचनाएँ — सब एक ही जगह।</p>
+      <div class="cta"><a class="btn btn-fill" href="#books"><span data-hi="कृतियाँ देखें" data-en="View Works">कृतियाँ देखें</span> <span class="a">→</span></a><a class="btn btn-ghost" href="#films" data-hi="फ़िल्में देखें" data-en="View Films">फ़िल्में देखें</a></div>
+    </div>
+    <div class="hero-portrait"><img src="assets/photos/portrait-1.webp" width="820" height="1160" fetchpriority="high" data-img-key="heroPortrait" data-img-dir="photos" alt="लेखक नाम / Author Name"><div class="cap" data-hi="लेखक नाम" data-en="Author Name">लेखक नाम</div></div>
+  </div>
+  <div class="specs">
+    <div class="spec"><div class="n">8</div><div class="l" data-hi="प्रकाशित कृतियाँ" data-en="Published Works">प्रकाशित कृतियाँ</div></div>
+    <div class="spec"><div class="n">14</div><div class="l" data-hi="आगामी कृतियाँ" data-en="Upcoming Works">आगामी कृतियाँ</div></div>
+    <div class="spec"><div class="n">6</div><div class="l" data-hi="साहित्यिक सम्मान" data-en="Literary Awards">साहित्यिक सम्मान</div></div>
+    <div class="spec"><div class="n">5</div><div class="l" data-hi="फ़िल्में" data-en="Films">फ़िल्में</div></div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="परिचय" data-en="About">परिचय</div><h2 data-hi="लेखक के बारे में" data-en="About the Author">लेखक के बारे में</h2></div><div class="side" data-hi="जन्म 1975 · शहर" data-en="Born 1975 · City">जन्म 1975 · शहर</div></div></div>
+  <div class="about reveal">
+    <div class="about-portrait">
+      <img src="assets/photos/portrait-2.webp" width="820" height="1092" loading="lazy" data-img-key="aboutPortrait" data-img-dir="photos" alt="लेखक नाम, लेखक का चित्र / Portrait of author Author Name">
+    </div>
+    <div class="abody">
+      <p data-key="aboutP1" data-hi="यह एक उदाहरण लेखक-परिचय है। अपनी कहानी यहाँ लिखें।" data-en="This is a sample author bio. Tell your story here.">यह एक उदाहरण लेखक-परिचय है। अपनी कहानी यहाँ लिखें।</p>
+      <p data-key="aboutP2" data-hi="दूसरा अनुच्छेद — अपनी किताबों, पुरस्कारों और सफ़र के बारे में बताएँ।" data-en="A second paragraph about your books, honours and journey.">दूसरा अनुच्छेद — अपनी किताबों, पुरस्कारों और सफ़र के बारे में बताएँ।</p>
+      <p class="pq" data-key="aboutPQ" data-hi="“एक छोटा-सा उद्धरण यहाँ आता है।”" data-en="“A short pull-quote goes here.”">“एक छोटा-सा उद्धरण यहाँ आता है।”</p>
+      <p data-key="aboutP4" data-hi="समापन अनुच्छेद यहाँ लिखें।" data-en="Write a closing paragraph here.">समापन अनुच्छेद यहाँ लिखें।</p>
+      <a class="bio-wiki" id="bioWiki" href="https://en.wikipedia.org/wiki/Author_Name" target="_blank" rel="noopener noreferrer" data-hi-aria="विकिपीडिया पर लेखक नाम" data-en-aria="Author Name on Wikipedia"><svg class="wiki-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z"/></svg><span data-hi="विकिपीडिया पर पूरा परिचय पढ़ें" data-en="Read the full profile on Wikipedia">विकिपीडिया पर पूरा परिचय पढ़ें</span></a>
+      
+    </div>
+    <div class="about-meta">
+      <div class="row"><div class="k" data-hi="जन्म" data-en="Born">जन्म</div><div class="v" data-hi="— · गाँव, शहर, उ.प्र." data-en="— · Village, City, U.P.">— · गाँव, शहर, उ.प्र.</div></div>
+      <div class="row"><div class="k" data-hi="विधाएँ" data-en="Genres">विधाएँ</div><div class="v" data-hi="उपन्यास · नाटक · आलोचना · संपादन · यात्रा-संस्मरण · सिनेमा" data-en="Novel · Play · Criticism · Editing · Travelogue · Cinema">उपन्यास · नाटक · आलोचना · संपादन · यात्रा-संस्मरण · सिनेमा</div></div>
+      <div class="row"><div class="k" data-hi="स्वर" data-en="Voice">स्वर</div><div class="v" data-hi="तीखा व्यंग्य, गहरी मानवीय करुणा" data-en="Sharp satire over a deep human compassion">तीखा व्यंग्य, गहरी मानवीय करुणा</div></div>
+      <div class="row"><div class="k" data-hi="सेवा" data-en="Service">सेवा</div><div class="v" data-hi="उ.प्र. प्रांतीय सिविल सेवा (PCS), अधिकारी" data-en="Officer, U.P. Provincial Civil Service (PCS)">उ.प्र. प्रांतीय सिविल सेवा (PCS), अधिकारी</div></div>
+      <div class="row"><div class="k" data-hi="निवास" data-en="Lives in">निवास</div><div class="v" data-hi="लखनऊ, उत्तर प्रदेश" data-en="Lucknow, Uttar Pradesh">लखनऊ, उत्तर प्रदेश</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="books"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="कृतियाँ" data-en="Works">कृतियाँ</div><h2 data-hi="प्रकाशित पुस्तकें" data-en="Published Books">प्रकाशित पुस्तकें</h2></div><div class="side" id="booksCount" data-hi="8 शीर्षक" data-en="8 titles">8 शीर्षक</div></div></div>
+  <div class="books reveal" id="booksGrid"></div>
+</div></section>
+
+<section id="forthcoming" class="band"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><span class="coming" data-hi="शीघ्र आ रही हैं" data-en="Coming soon">शीघ्र आ रही हैं</span><div class="kick" data-hi="आगामी कृतियाँ" data-en="Upcoming Works">आगामी कृतियाँ</div><h2 data-hi="प्रकाशनाधीन" data-en="In Production">प्रकाशनाधीन</h2></div><div class="side" id="forthCount" data-hi="14 शीर्षक" data-en="14 titles">14 शीर्षक</div></div></div>
+  <div class="reveal" id="forthGrid"></div>
+</div></section>
+
+<section id="films"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="सिनेमा" data-en="Cinema">सिनेमा</div><h2 data-hi="फ़िल्मोग्राफ़ी" data-en="Filmography">फ़िल्मोग्राफ़ी</h2></div><div class="side" data-hi="लेखक-निर्देशक" data-en="Writer-Director">लेखक-निर्देशक</div></div></div>
+  <div class="fcards reveal" id="filmsGrid"></div>
+  <p class="film-credit reveal" data-hi="किसी भी फ़िल्म पर क्लिक करें, कथासार, प्रमाणपत्र व समारोह देखें · समस्त फ़िल्मों के लेखक-निर्देशक: <b>लेखक नाम कौशिक</b>" data-en="Click any film for synopsis, certificates & festivals · All films written & directed by <b>Author Name Kaushik</b>">किसी भी फ़िल्म पर क्लिक करें, कथासार, प्रमाणपत्र व समारोह देखें · समस्त फ़िल्मों के लेखक-निर्देशक: <b>लेखक नाम कौशिक</b></p>
+</div></section>
+
+<section id="awards" class="band"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="सम्मान" data-en="Awards">सम्मान</div><h2 data-hi="पुरस्कार एवं सम्मान" data-en="Awards & Honours">पुरस्कार एवं सम्मान</h2></div><div class="side" data-hi="साहित्य · सिनेमा" data-en="Literature · Cinema">साहित्य · सिनेमा</div></div></div>
+  <div class="aw-grid reveal" id="awardsGrid"></div>
+  <div class="gallery-cap reveal" data-hi="समारोह की झलकियाँ" data-en="Ceremony highlights">समारोह की झलकियाँ</div>
+  <div class="reveal" id="ceremonyGal"></div>
+</div></section>
+
+<section id="timeline"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="यात्रा" data-en="Journey">यात्रा</div><h2 data-hi="लेखकीय यात्रा" data-en="A Writing Life">लेखकीय यात्रा</h2></div><div class="side" data-hi="2017 से अब तक" data-en="2017, present">2017 से अब तक</div></div></div>
+  <div class="timeline reveal" id="timelineWrap"></div>
+</div></section>
+
+<section id="appearances" class="band"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="आयोजन" data-en="Appearances">आयोजन</div><h2 data-hi="मंच एवं महोत्सव" data-en="Talks & Festivals">मंच एवं महोत्सव</h2></div><div class="side" data-hi="साहित्य महोत्सव" data-en="Literature festivals">साहित्य महोत्सव</div></div></div>
+  <div class="ev-list reveal" id="appearancesGrid"></div>
+</div></section>
+
+<section id="press"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="मीडिया" data-en="Media">मीडिया</div><h2 data-hi="मीडिया एवं समीक्षा" data-en="Media & Reviews">मीडिया एवं समीक्षा</h2></div><div class="side" data-hi="प्रेस · साक्षात्कार" data-en="Press · Interviews">प्रेस · साक्षात्कार</div></div></div>
+  <div class="tabs reveal" id="mediaTabs" role="tablist">
+    <button class="tab active" data-tab="reviews" role="tab" aria-selected="true" data-hi="समीक्षाएँ" data-en="Reviews">समीक्षाएँ</button>
+    <button class="tab" data-tab="interviews" role="tab" aria-selected="false" data-hi="साक्षात्कार" data-en="Interviews">साक्षात्कार</button>
+    <button class="tab" data-tab="coverage" role="tab" aria-selected="false" data-hi="प्रेस कवरेज" data-en="Press Coverage">प्रेस कवरेज</button>
+  </div>
+  <div class="tabpanel active" id="tab-reviews"><div class="rwall" id="reviewsMarquee"></div><div class="reviews-more"><button class="btn btn-ghost" id="reviewsAll" data-hi="सभी समीक्षाएँ देखें →" data-en="See all reviews →">सभी समीक्षाएँ देखें →</button></div></div>
+  <div class="tabpanel" id="tab-interviews"><div id="videosCar"></div></div>
+  <div class="tabpanel" id="tab-coverage"><div id="pressCar"></div><div class="reviews-more"><button class="btn btn-ghost" id="pressAll" data-hi="सभी प्रेस कवरेज देखें →" data-en="View all press coverage →">सभी प्रेस कवरेज देखें →</button></div></div>
+</div></section>
+
+<section id="notes"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="उनके शब्दों में" data-en="In his words">उनके शब्दों में</div><h2 data-hi="विचार, साक्षात्कार एवं फ़ीचर" data-en="Reflections, Talks & Features">विचार, साक्षात्कार एवं फ़ीचर</h2></div><div class="side" data-hi="लेखक की क़लम से" data-en="From the author's pen">लेखक की क़लम से</div></div></div>
+  <div class="notes-layout reveal">
+    <aside class="notes-aside">
+      <img src="assets/photos/notes-portrait.webp" width="820" height="1025" loading="lazy" data-img-key="notesPortrait" data-img-dir="photos" alt="लेखक नाम / Author Name">
+      <div class="notes-aside-cap"><span class="qmark" aria-hidden="true">”</span><span data-hi="लेखक की क़लम से" data-en="From the author's pen">लेखक की क़लम से</span></div>
+    </aside>
+    <div class="notes-grid" id="notesGrid"></div>
+  </div>
+</div></section>
+
+<div class="featured" role="region" data-hi-aria="इनमें फ़ीचर्ड" data-en-aria="Featured in">
+  <div class="flab" data-hi="इनमें फ़ीचर्ड" data-en="Featured in">इनमें फ़ीचर्ड</div>
+  <div class="ftrack" id="featuredTrack"></div>
+</div>
+
+<section id="gallery" class="band"><div class="wrap">
+  <div class="shead reveal"><div class="top"><div><div class="kick" data-hi="तस्वीरें" data-en="Gallery">तस्वीरें</div><h2 data-hi="आयोजन एवं मंच" data-en="Events & Stage">आयोजन एवं मंच</h2></div><div class="side" data-hi="विमोचन · महोत्सव · रंगमंच" data-en="Launches · Festivals · Theatre">विमोचन · महोत्सव · रंगमंच</div></div></div>
+</div><div class="wall reveal" id="eventWall"></div>
+  <div class="wrap"><div class="gallery-more reveal"><button class="btn btn-ghost" id="galleryAll" data-hi="सभी तस्वीरें देखें →" data-en="View all photos →">सभी तस्वीरें देखें →</button></div></div></section>
+
+<section id="contact" class="connect band"><div class="wrap">
+  <div class="connect-grid reveal">
+    <div class="kick" data-hi="जुड़े रहें" data-en="Stay in touch">जुड़े रहें</div>
+    <h2 class="connect-h" data-key="connectH" data-hi="संपर्क करें" data-en="Get in touch">संपर्क करें</h2>
+    <p class="connect-sub" data-key="connectSub" data-hi="ईमेल या सोशल पर जुड़ें।" data-en="Reach out by email or social.">ईमेल या सोशल पर जुड़ें।</p>
+    <form class="nl-form" id="nlForm" action="https://formspree.io/f/mgobqqda" method="POST">
+      <input type="hidden" name="_subject" value="Newsletter signup, example.com">
+      <input type="hidden" name="form" value="newsletter">
+      <input type="email" name="email" required autocomplete="email" data-hi-ph="आपका ईमेल पता" data-en-ph="Your email address" placeholder="आपका ईमेल पता">
+      <button class="btn btn-fill" type="submit"><span data-hi="सदस्य बनें" data-en="Subscribe">सदस्य बनें</span> <span class="a">→</span></button>
+    </form>
+    <div class="form-msg" id="nlMsg" role="status"></div>
+    <div class="connect-or" data-hi="या, सीधे संपर्क करें" data-en="or reach out directly">या, सीधे संपर्क करें</div>
+    <div class="csocial" id="csocial"></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="foot-in">
+  <span>© <span id="yr"></span> <span data-hi="लेखक नाम. सर्वाधिकार सुरक्षित।" data-en="Author Name. All rights reserved.">लेखक नाम. सर्वाधिकार सुरक्षित।</span></span>
+  <span class="g"><span data-hi="लेखक · कवि · आलोचक" data-en="Author · Poet · Critic">लेखक · कवि · आलोचक</span> <span class="foot-dot" title="">·</span></span>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="चित्र दृश्य" data-hi-aria="चित्र दृश्य" data-en-aria="Image viewer" aria-hidden="true"><button class="lb-x" id="lbx" data-hi-aria="बंद करें" data-en-aria="Close">×</button><div id="lbslot"></div></div>
+
+<script src="assets/js/app.js?v=209c13d58b" defer></script>
+<script>(function(){try{if(new URLSearchParams(location.search).get('edit')==='1'){var s=document.createElement('script');s.src='assets/js/studio.js?v=39ebf65420';s.defer=true;document.body.appendChild(s);}}catch(e){}})();</script>
+</body>
+</html>

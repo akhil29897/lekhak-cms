@@ -1,0 +1,60 @@
+# ===== example.com =====
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+# Force HTTPS
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # SPA-style fallback: serve index.html for clean routes that don't map to a
+  # real file, BUT never for /assets/ requests or static-asset extensions, so a
+  # genuinely missing asset returns a normal 404 instead of the 38KB homepage.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/assets/
+  RewriteCond %{REQUEST_URI} !\.(?:js|mjs|css|json|map|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|otf|mp4|webm|pdf|txt|xml|webmanifest)$ [NC]
+  RewriteRule ^ /index.html [L]
+</IfModule>
+
+# Cache static assets long. CSS/JS/images are all versioned with ?v= in the
+# markup, so a new deploy changes their URL and the browser refetches anyway.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+  # HTML is the UNVERSIONED entry point: never hard-cache it, or deploys stay
+  # invisible for a day. Always revalidate instead.
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# index.html + content.json must always revalidate so a deploy shows up
+# immediately for every visitor (no 24h stale window, no hard-refresh needed).
+# no-cache still allows cheap 304s when nothing changed.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|json)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  # Baseline security headers (HTTPS already forced above).
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+</IfModule>
+
+
+# Compress text assets
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+# Clean non-file routes are handled by the SPA-style RewriteRule above (served
+# as index.html with a 200). Anything that falls through to here is a genuinely
+# missing file (e.g. under /assets/ or a static extension), so let it return a
+# normal 404 rather than the full 38KB homepage.

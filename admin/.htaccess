@@ -1,0 +1,13 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+
+# Discovery pipeline internals: never serve these directly over HTTP.
+<FilesMatch "(^_pending\.json$|^config\.local\.php($|\.example$)|^discover\.php$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

@@ -1,0 +1,28 @@
+# --- secrets / per-deployment config (NEVER commit) ---
+admin/config.local.php
+
+# --- live content & uploads (bring your own) ---
+# Copy content.sample.json -> content.json to get started.
+content.json
+content.draft.json
+admin/_pending.json
+
+# --- uploaded media: keep images out of git ---
+assets/covers/
+assets/photos/
+assets/films/
+assets/events/
+assets/press/
+assets/awards/
+assets/awardlogos/
+assets/reviewers/
+assets/appearances/
+assets/video-thumbs/
+assets/press-kit/
+
+# --- OS / editor / build cruft ---
+.DS_Store
+**/.DS_Store
+.claude/
+__pycache__/
+*.zip

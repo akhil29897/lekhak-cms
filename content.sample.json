@@ -1,0 +1,20 @@
+{
+  "settings": { "palette": "terracotta", "lang": "en", "focal": {}, "images": {}, "imgbox": {} },
+  "texts": {
+    "heroStandfirst": { "hi": "समकालीन लेखक", "en": "Contemporary author" },
+    "heroLead": { "hi": "पुस्तकें, लेख और रचनाएँ — सब एक ही जगह।", "en": "Books, essays and work, all in one place." },
+    "aboutP1": { "hi": "यह एक उदाहरण लेखक-परिचय है। अपनी कहानी यहाँ लिखें।", "en": "This is a sample author bio. Tell your story here." },
+    "aboutP2": { "hi": "दूसरा अनुच्छेद — अपनी किताबों और सफ़र के बारे में बताएँ।", "en": "A second paragraph about your books and journey." }
+  },
+  "published": [
+    { "t": { "hi": "पुस्तक एक", "en": "Book One" }, "gen": { "hi": "उपन्यास", "en": "Novel" }, "meta": { "hi": "प्रकाशक · 2020", "en": "Publisher · 2020" }, "cov": "sample-book-1", "bl": { "hi": "एक छोटी-सी झलक।", "en": "A short blurb about the book." }, "full": { "hi": "पुस्तक का पूरा विवरण यहाँ आता है।", "en": "A fuller description of the book goes here." }, "buy": "https://example.com", "stores": [ { "nm": "Store", "url": "https://example.com" } ], "listen": false },
+    { "t": { "hi": "पुस्तक दो", "en": "Book Two" }, "gen": { "hi": "कहानी-संग्रह", "en": "Stories" }, "meta": { "hi": "प्रकाशक · 2022", "en": "Publisher · 2022" }, "cov": "sample-book-2", "bl": { "hi": "एक और झलक।", "en": "Another short blurb." }, "full": { "hi": "विवरण यहाँ।", "en": "Description here." }, "buy": "https://example.com", "stores": [], "listen": false }
+  ],
+  "press": [
+    { "q": { "hi": "एक प्रशंसात्मक उद्धरण यहाँ आता है।", "en": "A glowing pull-quote goes here." }, "by": { "hi": "समीक्षक", "en": "A Reviewer" }, "role": { "hi": "आलोचक", "en": "Critic" }, "book": { "hi": "पुस्तक एक", "en": "Book One" }, "platform": { "hi": "", "en": "" }, "avatar": null },
+    { "q": { "hi": "दूसरा उद्धरण।", "en": "A second quote." }, "by": { "hi": "पत्रिका", "en": "A Magazine" }, "role": { "hi": "", "en": "" }, "book": { "hi": "पुस्तक दो", "en": "Book Two" }, "platform": { "hi": "पत्रिका", "en": "Magazine" }, "avatar": null }
+  ],
+  "forthcoming": [], "films": [], "awards": [], "videos": [],
+  "gallery": [], "pressclips": [], "ceremony": [], "milestones": [],
+  "appearances": [], "notes": []
+}
